@@ -21,6 +21,7 @@ towards my organisation's success.
 #### Education
 
 - BSc (Honours) degree in Information Technology and Management | University of Moratuwa | Jan 2016 - May 2020
+-  Master of Philosophy (MPhil) degree in Information Systems | Queensland University of Technology (QUT)| Jul 2023 - Nov 2026
 
 
 
